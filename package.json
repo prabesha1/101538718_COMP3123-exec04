@@ -1,0 +1,20 @@
+{
+  "name": "101538718_comp3123-exec04",
+  "version": "1.0.0",
+  "description": "Express JS Lab Exercise 04",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Prabesh Shrestha",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
